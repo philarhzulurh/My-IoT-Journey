@@ -8,6 +8,8 @@ I am an IoT student at Durban University of Technology.
 - C++
 - Python
 - C#
+- HTML
+- CSS & Javascript 
 - Arduino
 - Artificial Intelligence
 - Git and GitHub
